@@ -1,0 +1,366 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 820" width="680" height="820" font-family="Georgia, serif">
+  <defs>
+
+    <!-- Shadow filters -->
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="24" flood-color="rgba(60,30,10,0.18)"/>
+    </filter>
+    <filter id="cardShadowSm" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="14" flood-color="rgba(60,30,10,0.13)"/>
+    </filter>
+    <filter id="tagShadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="rgba(0,0,0,0.1)"/>
+    </filter>
+    <filter id="floatShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="32" flood-color="rgba(40,20,0,0.22)"/>
+    </filter>
+
+    <!-- Clip paths -->
+    <clipPath id="card1Clip"><rect width="420" height="260" rx="16"/></clipPath>
+    <clipPath id="card2Clip"><rect width="310" height="200" rx="14"/></clipPath>
+    <clipPath id="card3Clip"><rect width="280" height="170" rx="12"/></clipPath>
+    <clipPath id="chipClip"><rect width="170" height="58" rx="29"/></clipPath>
+    <clipPath id="pillClip"><rect width="130" height="42" rx="21"/></clipPath>
+
+    <!-- Gradients -->
+    <linearGradient id="darkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#111118"/>
+      <stop offset="100%" style="stop-color:#1a1a2e"/>
+    </linearGradient>
+
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1f12"/>
+      <stop offset="100%" style="stop-color:#061510"/>
+    </linearGradient>
+
+    <linearGradient id="warmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f7e8d8"/>
+      <stop offset="100%" style="stop-color:#f0dcc4"/>
+    </linearGradient>
+
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8f0ff"/>
+      <stop offset="100%" style="stop-color:#dce8ff"/>
+    </linearGradient>
+
+    <linearGradient id="creamGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fdfaf5"/>
+      <stop offset="100%" style="stop-color:#f7f2ea"/>
+    </linearGradient>
+
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8a020"/>
+      <stop offset="100%" style="stop-color:#d4880a"/>
+    </linearGradient>
+
+    <linearGradient id="greenAccGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00c860"/>
+      <stop offset="100%" style="stop-color:#009040"/>
+    </linearGradient>
+
+    <linearGradient id="peachBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8a87c"/>
+      <stop offset="100%" style="stop-color:#d4906a"/>
+    </linearGradient>
+
+    <radialGradient id="bgGlow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.06)"/>
+      <stop offset="100%" style="stop-color:rgba(0,0,0,0)"/>
+    </radialGradient>
+
+  </defs>
+
+  <!-- ═══ BACKGROUND — matches portfolio peach ═══ -->
+  <rect width="680" height="820" fill="url(#peachBg)"/>
+  <rect width="680" height="820" fill="url(#bgGlow)"/>
+
+  <!-- subtle noise texture lines -->
+  <g opacity="0.04" stroke="#fff" stroke-width="0.5">
+    <line x1="0" y1="120" x2="680" y2="120"/>
+    <line x1="0" y1="240" x2="680" y2="240"/>
+    <line x1="0" y1="360" x2="680" y2="360"/>
+    <line x1="0" y1="480" x2="680" y2="480"/>
+    <line x1="0" y1="600" x2="680" y2="600"/>
+    <line x1="0" y1="720" x2="680" y2="720"/>
+  </g>
+
+  <!-- ═══════════════════════════════════
+       CARD 1 — LANGGRAPH LOGISTICS (main, top)
+  ═══════════════════════════════════ -->
+  <g transform="translate(60, 42)" filter="url(#floatShadow)">
+    <rect width="420" height="260" rx="16" fill="url(#darkGrad)" clip-path="url(#card1Clip)"/>
+
+    <!-- top accent bar -->
+    <rect width="420" height="3" rx="1.5" fill="url(#amberGrad)"/>
+
+    <!-- grid overlay inside card -->
+    <g opacity="0.06" stroke="#e8a020" stroke-width="0.5">
+      <line x1="0" y1="65" x2="420" y2="65"/>
+      <line x1="0" y1="130" x2="420" y2="130"/>
+      <line x1="0" y1="195" x2="420" y2="195"/>
+      <line x1="105" y1="0" x2="105" y2="260"/>
+      <line x1="210" y1="0" x2="210" y2="260"/>
+      <line x1="315" y1="0" x2="315" y2="260"/>
+    </g>
+
+    <!-- route dashed lines (decorative) -->
+    <path d="M20,180 Q120,120 220,150 T420,100" stroke="rgba(232,160,32,0.18)" stroke-width="1.5" stroke-dasharray="6,5" fill="none"/>
+    <path d="M0,220 Q100,170 200,200 T420,160" stroke="rgba(232,160,32,0.1)" stroke-width="1" stroke-dasharray="4,6" fill="none"/>
+
+    <!-- route nodes -->
+    <circle cx="120" cy="140" r="4" fill="rgba(232,160,32,0.5)"/>
+    <circle cx="250" cy="138" r="4" fill="rgba(232,160,32,0.5)"/>
+    <circle cx="360" cy="118" r="3" fill="rgba(232,160,32,0.35)"/>
+
+    <!-- card header -->
+    <rect x="16" y="16" width="80" height="20" rx="4" fill="rgba(232,160,32,0.15)"/>
+    <text x="26" y="30" font-family="'Courier New', monospace" font-size="8.5" fill="#e8a020" letter-spacing="1" font-weight="bold">PROJECT 01</text>
+
+    <text x="16" y="66" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#f4f0e8" font-weight="bold" letter-spacing="-0.5">Logistics Intelligence</text>
+    <text x="16" y="86" font-family="Georgia, serif" font-size="13" fill="rgba(244,240,232,0.55)" font-style="italic">NL-to-SQL · LangGraph · MySQL</text>
+
+    <!-- divider -->
+    <line x1="16" y1="98" x2="404" y2="98" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+
+    <!-- stat blocks -->
+    <g transform="translate(16, 110)">
+      <!-- stat 1 -->
+      <rect width="90" height="52" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(232,160,32,0.2)" stroke-width="1"/>
+      <text x="45" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#e8a020" font-weight="bold">NL</text>
+      <text x="45" y="36" text-anchor="middle" font-family="'Courier New',monospace" font-size="7" fill="rgba(244,240,232,0.45)" letter-spacing="0.5">→SQL</text>
+      <text x="45" y="48" text-anchor="middle" font-family="'Courier New',monospace" font-size="6.5" fill="rgba(232,160,32,0.6)" letter-spacing="0.5">PIPELINE</text>
+
+      <!-- stat 2 -->
+      <rect x="102" width="90" height="52" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(232,160,32,0.2)" stroke-width="1"/>
+      <text x="147" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#e8a020" font-weight="bold">6</text>
+      <text x="147" y="36" text-anchor="middle" font-family="'Courier New',monospace" font-size="7" fill="rgba(244,240,232,0.45)" letter-spacing="0.5">NODES</text>
+      <text x="147" y="48" text-anchor="middle" font-family="'Courier New',monospace" font-size="6.5" fill="rgba(232,160,32,0.6)" letter-spacing="0.5">LANGGRAPH</text>
+
+      <!-- stat 3 -->
+      <rect x="204" width="90" height="52" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(232,160,32,0.2)" stroke-width="1"/>
+      <text x="249" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#e8a020" font-weight="bold">3</text>
+      <text x="249" y="36" text-anchor="middle" font-family="'Courier New',monospace" font-size="7" fill="rgba(244,240,232,0.45)" letter-spacing="0.5">PLATFORMS</text>
+      <text x="249" y="48" text-anchor="middle" font-family="'Courier New',monospace" font-size="6.5" fill="rgba(232,160,32,0.6)" letter-spacing="0.5">INTEGRATED</text>
+    </g>
+
+    <!-- bottom tags row -->
+    <g transform="translate(16, 214)">
+      <rect width="68" height="22" rx="11" fill="rgba(232,160,32,0.12)" stroke="rgba(232,160,32,0.3)" stroke-width="1"/>
+      <text x="34" y="15" text-anchor="middle" font-family="'Courier New',monospace" font-size="8" fill="#e8a020">LangGraph</text>
+
+      <rect x="78" width="50" height="22" rx="11" fill="rgba(232,160,32,0.08)" stroke="rgba(232,160,32,0.2)" stroke-width="1"/>
+      <text x="103" y="15" text-anchor="middle" font-family="'Courier New',monospace" font-size="8" fill="rgba(232,160,32,0.8)">MySQL</text>
+
+      <rect x="138" width="68" height="22" rx="11" fill="rgba(232,160,32,0.08)" stroke="rgba(232,160,32,0.2)" stroke-width="1"/>
+      <text x="172" y="15" text-anchor="middle" font-family="'Courier New',monospace" font-size="8" fill="rgba(232,160,32,0.8)">OpenAI</text>
+
+      <rect x="216" width="50" height="22" rx="11" fill="rgba(232,160,32,0.08)" stroke="rgba(232,160,32,0.2)" stroke-width="1"/>
+      <text x="241" y="15" text-anchor="middle" font-family="'Courier New',monospace" font-size="8" fill="rgba(232,160,32,0.8)">Slack</text>
+    </g>
+
+    <!-- corner dot accent -->
+    <circle cx="404" cy="244" r="3" fill="rgba(232,160,32,0.3)"/>
+    <circle cx="394" cy="244" r="2" fill="rgba(232,160,32,0.15)"/>
+  </g>
+
+  <!-- ═══════════════════════════════════
+       CARD 2 — ROBOFLOW VISION (bottom-left)
+  ═══════════════════════════════════ -->
+  <g transform="translate(28, 338)" filter="url(#cardShadow)">
+    <rect width="310" height="200" rx="14" fill="url(#greenGrad)" clip-path="url(#card2Clip)"/>
+
+    <!-- scanlines -->
+    <g opacity="0.05" stroke="#00ff88" stroke-width="0.5">
+      <line x1="0" y1="50" x2="310" y2="50"/>
+      <line x1="0" y1="100" x2="310" y2="100"/>
+      <line x1="0" y1="150" x2="310" y2="150"/>
+    </g>
+
+    <!-- animated dot grid -->
+    <g fill="rgba(0,255,136,0.06)">
+      <circle cx="30" cy="170" r="1.5"/> <circle cx="60" cy="170" r="1.5"/>
+      <circle cx="90" cy="170" r="1.5"/> <circle cx="120" cy="170" r="1.5"/>
+      <circle cx="150" cy="170" r="1.5"/> <circle cx="180" cy="170" r="1.5"/>
+      <circle cx="30" cy="185" r="1.5"/> <circle cx="60" cy="185" r="1.5"/>
+      <circle cx="90" cy="185" r="1.5"/> <circle cx="120" cy="185" r="1.5"/>
+    </g>
+
+    <!-- top bar -->
+    <rect width="310" height="3" rx="1.5" fill="url(#greenAccGrad)"/>
+
+    <!-- badge -->
+    <rect x="14" y="14" width="74" height="19" rx="4" fill="rgba(0,255,136,0.12)"/>
+    <text x="23" y="27" font-family="'Courier New',monospace" font-size="8" fill="#00c860" letter-spacing="0.5" font-weight="bold">PROJECT 02</text>
+
+    <text x="14" y="60" font-family="Georgia,serif" font-size="19" fill="#e8f0ea" font-weight="bold">Waste Vision</text>
+    <text x="14" y="78" font-family="Georgia,serif" font-size="11" fill="rgba(232,240,234,0.5)" font-style="italic">Roboflow · CNN · OpenCV</text>
+
+    <line x1="14" y1="88" x2="296" y2="88" stroke="rgba(0,255,136,0.1)" stroke-width="1"/>
+
+    <!-- simulated bounding box visual -->
+    <g transform="translate(170, 95)">
+      <rect width="122" height="78" rx="4" fill="rgba(0,255,136,0.05)" stroke="rgba(0,255,136,0.15)" stroke-width="1"/>
+      <!-- mini bbox 1 -->
+      <rect x="8" y="8" width="38" height="34" rx="2" fill="none" stroke="#00c860" stroke-width="1.5"/>
+      <rect x="8" y="3" width="60" height="12" rx="3" fill="#00c860"/>
+      <text x="11" y="12" font-family="'Courier New',monospace" font-size="6.5" fill="#000">plastic 91%</text>
+      <!-- mini bbox 2 -->
+      <rect x="55" y="18" width="55" height="42" rx="2" fill="none" stroke="#3a8eff" stroke-width="1.5"/>
+      <rect x="55" y="13" width="55" height="12" rx="3" fill="#3a8eff"/>
+      <text x="58" y="22" font-family="'Courier New',monospace" font-size="6" fill="#fff">glass 83%</text>
+      <!-- mini bbox 3 -->
+      <rect x="10" y="46" width="40" height="28" rx="2" fill="none" stroke="#ffaa00" stroke-width="1.5"/>
+      <rect x="10" y="41" width="60" height="12" rx="3" fill="#ffaa00"/>
+      <text x="13" y="50" font-family="'Courier New',monospace" font-size="6" fill="#000">cardboard 88%</text>
+    </g>
+
+    <!-- class count stat -->
+    <g transform="translate(14, 100)">
+      <text font-family="Georgia,serif" font-size="30" fill="#00c860" font-weight="bold">10</text>
+      <text x="0" y="20" font-family="'Courier New',monospace" font-size="8" fill="rgba(0,200,96,0.6)" letter-spacing="0.5">WASTE CLASSES</text>
+    </g>
+
+    <!-- tags -->
+    <g transform="translate(14, 164)">
+      <rect width="56" height="20" rx="10" fill="rgba(0,255,136,0.1)" stroke="rgba(0,255,136,0.25)" stroke-width="1"/>
+      <text x="28" y="14" text-anchor="middle" font-family="'Courier New',monospace" font-size="7.5" fill="#00c860">Roboflow</text>
+      <rect x="64" width="46" height="20" rx="10" fill="rgba(0,255,136,0.07)"/>
+      <text x="87" y="14" text-anchor="middle" font-family="'Courier New',monospace" font-size="7.5" fill="rgba(0,200,96,0.7)">OpenCV</text>
+    </g>
+
+    <circle cx="294" cy="188" r="2.5" fill="rgba(0,255,136,0.25)"/>
+  </g>
+
+  <!-- ═══════════════════════════════════
+       CARD 3 — EXPERTISE PANEL (bottom-right)
+  ═══════════════════════════════════ -->
+  <g transform="translate(358, 365)" filter="url(#cardShadow)">
+    <rect width="272" height="326" rx="14" fill="url(#creamGrad)" clip-path="url(#card3Clip)"/>
+    <rect width="272" height="326" rx="14" fill="#fdfaf5" stroke="rgba(0,0,0,0.07)" stroke-width="1"/>
+
+    <!-- top accent -->
+    <rect width="272" height="3" rx="1.5" fill="#1a1a1a"/>
+
+    <!-- header -->
+    <text x="16" y="30" font-family="'Courier New',monospace" font-size="8" fill="#888" letter-spacing="2">EXPERTISE</text>
+    <text x="16" y="52" font-family="Georgia,serif" font-size="17" fill="#1a1a1a" font-weight="bold" letter-spacing="-0.3">Production-Scale</text>
+    <text x="16" y="70" font-family="Georgia,serif" font-size="17" fill="#1a1a1a" font-weight="bold" letter-spacing="-0.3">Intelligence</text>
+
+    <line x1="16" y1="80" x2="256" y2="80" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+
+    <!-- skill rows -->
+    <!-- 01 -->
+    <g transform="translate(16, 92)">
+      <rect width="16" height="16" rx="3" fill="#1a1a1a"/>
+      <text x="8" y="12" text-anchor="middle" font-family="'Courier New',monospace" font-size="7" fill="#fff" font-weight="bold">01</text>
+      <text x="24" y="12" font-family="Georgia,serif" font-size="11.5" fill="#1a1a1a" font-weight="bold">LLM &amp; LangGraph Systems</text>
+      <line x1="0" y1="22" x2="240" y2="22" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+    </g>
+    <!-- 02 -->
+    <g transform="translate(16, 120)">
+      <rect width="16" height="16" rx="3" fill="#3a8eff"/>
+      <text x="8" y="12" text-anchor="middle" font-family="'Courier New',monospace" font-size="7" fill="#fff" font-weight="bold">02</text>
+      <text x="24" y="12" font-family="Georgia,serif" font-size="11.5" fill="#1a1a1a" font-weight="bold">Computer Vision (CNN)</text>
+      <line x1="0" y1="22" x2="240" y2="22" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+    </g>
+    <!-- 03 -->
+    <g transform="translate(16, 148)">
+      <rect width="16" height="16" rx="3" fill="#b060ff"/>
+      <text x="8" y="12" text-anchor="middle" font-family="'Courier New',monospace" font-size="7" fill="#fff" font-weight="bold">03</text>
+      <text x="24" y="12" font-family="Georgia,serif" font-size="11.5" fill="#1a1a1a" font-weight="bold">Production ML Pipelines</text>
+      <line x1="0" y1="22" x2="240" y2="22" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+    </g>
+    <!-- 04 -->
+    <g transform="translate(16, 176)">
+      <rect width="16" height="16" rx="3" fill="#e8a020"/>
+      <text x="8" y="12" text-anchor="middle" font-family="'Courier New',monospace" font-size="7" fill="#fff" font-weight="bold">04</text>
+      <text x="24" y="12" font-family="Georgia,serif" font-size="11.5" fill="#1a1a1a" font-weight="bold">Graph Databases (Neo4j)</text>
+      <line x1="0" y1="22" x2="240" y2="22" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+    </g>
+    <!-- 05 -->
+    <g transform="translate(16, 204)">
+      <rect width="16" height="16" rx="3" fill="#00c860"/>
+      <text x="8" y="12" text-anchor="middle" font-family="'Courier New',monospace" font-size="7" fill="#fff" font-weight="bold">05</text>
+      <text x="24" y="12" font-family="Georgia,serif" font-size="11.5" fill="#1a1a1a" font-weight="bold">Full-Stack Development</text>
+      <line x1="0" y1="22" x2="240" y2="22" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+    </g>
+    <!-- 06 -->
+    <g transform="translate(16, 232)">
+      <rect width="16" height="16" rx="3" fill="#ff5566"/>
+      <text x="8" y="12" text-anchor="middle" font-family="'Courier New',monospace" font-size="7" fill="#fff" font-weight="bold">06</text>
+      <text x="24" y="12" font-family="Georgia,serif" font-size="11.5" fill="#1a1a1a" font-weight="bold">API &amp; Backend Integration</text>
+      <line x1="0" y1="22" x2="240" y2="22" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+    </g>
+
+    <!-- bottom stat area -->
+    <rect x="16" y="264" width="240" height="48" rx="8" fill="rgba(0,0,0,0.03)" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+    <text x="136" y="281" text-anchor="middle" font-family="'Courier New',monospace" font-size="7.5" fill="#888" letter-spacing="1.5">PROJECTS SHIPPED</text>
+    <g transform="translate(36, 287)">
+      <text font-family="Georgia,serif" font-size="18" fill="#1a1a1a" font-weight="bold">3</text>
+      <line x1="30" y1="0" x2="30" y2="18" stroke="rgba(0,0,0,0.12)" stroke-width="1"/>
+      <text x="42" font-family="Georgia,serif" font-size="18" fill="#1a1a1a" font-weight="bold">6</text>
+      <line x1="72" y1="0" x2="72" y2="18" stroke="rgba(0,0,0,0.12)" stroke-width="1"/>
+      <text x="84" font-family="Georgia,serif" font-size="18" fill="#1a1a1a" font-weight="bold">∞</text>
+      <text x="12" y="24" font-family="'Courier New',monospace" font-size="6" fill="#aaa">AI Apps</text>
+      <text x="46" y="24" font-family="'Courier New',monospace" font-size="6" fill="#aaa">Domains</text>
+      <text x="88" y="24" font-family="'Courier New',monospace" font-size="6" fill="#aaa">Scale</text>
+    </g>
+  </g>
+
+  <!-- ═══════════════════════════════════
+       FLOATING STATUS CHIP (top-right)
+  ═══════════════════════════════════ -->
+  <g transform="translate(468, 28)" filter="url(#cardShadowSm)">
+    <rect width="168" height="52" rx="26" fill="#fff"/>
+    <circle cx="26" cy="26" r="14" fill="#f0faf5"/>
+    <circle cx="26" cy="26" r="7" fill="#00c860"/>
+    <circle cx="26" cy="26" r="3.5" fill="#00ff88"/>
+    <!-- pulse ring -->
+    <circle cx="26" cy="26" r="11" fill="none" stroke="#00c860" stroke-width="1" opacity="0.4"/>
+    <text x="46" y="21" font-family="'Courier New',monospace" font-size="8.5" fill="#1a1a1a" font-weight="bold">Available for</text>
+    <text x="46" y="35" font-family="'Courier New',monospace" font-size="8.5" fill="#00a050">Work · 2025</text>
+  </g>
+
+  <!-- ═══════════════════════════════════
+       FLOATING INTEGRATION PILL (between cards)
+  ═══════════════════════════════════ -->
+  <g transform="translate(160, 316)" filter="url(#tagShadow)">
+    <rect width="250" height="38" rx="19" fill="#1a1a1a"/>
+    <text x="20" y="24" font-family="'Courier New',monospace" font-size="9" fill="rgba(255,255,255,0.5)" letter-spacing="1">INTEGRATIONS</text>
+    <!-- platform icons -->
+    <rect x="130" y="9" width="20" height="20" rx="4" fill="#4a154b"/>
+    <text x="140" y="23" text-anchor="middle" font-size="10" fill="#ECB22E">S</text>
+    <rect x="156" y="9" width="20" height="20" rx="4" fill="#25D366"/>
+    <text x="166" y="23" text-anchor="middle" font-size="10" fill="#fff">W</text>
+    <rect x="182" y="9" width="20" height="20" rx="4" fill="#fff"/>
+    <text x="192" y="23" text-anchor="middle" font-size="10" fill="#000">N</text>
+    <text x="210" y="24" font-family="'Courier New',monospace" font-size="9" fill="rgba(255,255,255,0.3)">+3</text>
+  </g>
+
+  <!-- ═══════════════════════════════════
+       BOTTOM LABEL BAR
+  ═══════════════════════════════════ -->
+  <g transform="translate(0, 768)">
+    <rect width="680" height="52" fill="rgba(0,0,0,0.08)"/>
+    <line x1="0" y1="0" x2="680" y2="0" stroke="rgba(0,0,0,0.1)" stroke-width="1"/>
+    <text x="32" y="31" font-family="'Courier New',monospace" font-size="9" fill="rgba(255,255,255,0.5)" letter-spacing="2">HARSH VEKARIYA</text>
+    <circle cx="178" cy="26" r="2" fill="rgba(255,255,255,0.25)"/>
+    <text x="190" y="31" font-family="'Courier New',monospace" font-size="9" fill="rgba(255,255,255,0.4)" letter-spacing="1">AI/ML PRODUCTION ENGINEERING</text>
+    <text x="648" y="31" text-anchor="end" font-family="'Courier New',monospace" font-size="9" fill="rgba(255,255,255,0.3)">2025</text>
+  </g>
+
+  <!-- ═══════════════════════════════════
+       DECORATIVE CORNER MARKS
+  ═══════════════════════════════════ -->
+  <!-- top-left bracket -->
+  <g stroke="rgba(255,255,255,0.2)" stroke-width="1.5" fill="none">
+    <line x1="16" y1="16" x2="40" y2="16"/>
+    <line x1="16" y1="16" x2="16" y2="40"/>
+  </g>
+  <!-- bottom-right bracket -->
+  <g stroke="rgba(255,255,255,0.2)" stroke-width="1.5" fill="none">
+    <line x1="664" y1="752" x2="640" y2="752"/>
+    <line x1="664" y1="752" x2="664" y2="728"/>
+  </g>
+
+</svg>
